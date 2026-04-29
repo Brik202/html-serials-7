@@ -1,0 +1,144 @@
+.img-box, .img-box-lg, .img-box-wide {
+  width: 100%;
+  object-fit: cover;
+  border: 1px solid #bfbfbf;
+}
+
+.sidebar-item { margin-bottom: 22px; }
+.sidebar-title { font-weight: 600; margin-bottom: 6px; }
+.sidebar-text { font-size: 14px; line-height: 1.35; margin-bottom: 8px; }
+
+.img-box { height: 170px; }
+.img-box-lg { height: 240px; }
+.img-box-wide { height: 110px; }
+
+@media (min-width: 992px) {
+  .img-box-lg { height: 348px; }
+}
+
+.side-sep { 
+  border-left: 1px solid #bfbfbf;
+  padding-left: 1.5rem !important;
+}
+
+.circle-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 1px solid #bfbfbf;
+}
+
+.block-img-sm {
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid #bfbfbf;
+}
+
+.transition-scale {
+  transition: transform 0.3s ease-in-out;
+}
+.transition-scale:hover {
+  transform: scale(1.05);
+}
+/* Оформление блока визуализации D3 */
+.visualization-section {
+  margin: 28px 0;
+}
+
+.visualization-controls {
+  margin-bottom: 16px;
+}
+
+.visualization-controls label {
+  display: inline-block;
+  margin: 6px 0;
+}
+
+.visualization-controls select,
+.visualization-controls input[type="button"] {
+  margin-left: 8px;
+}
+
+.chart-note {
+  max-width: 760px;
+  margin: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #555;
+}
+
+.chart-wrapper {
+  position: relative;
+  max-width: 980px;
+  overflow-x: auto;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff;
+}
+
+#serials-chart {
+  display: block;
+  width: 100%;
+  min-width: 760px;
+  height: auto;
+}
+
+.chart-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.chart-axis,
+.chart-axis-label {
+  font-size: 13px;
+}
+
+.chart-grid line {
+  stroke: #e0e0e0;
+}
+
+.chart-grid path {
+  stroke-width: 0;
+}
+
+.chart-bar {
+  fill: #4f7cc9;
+}
+
+.chart-bar:hover,
+.chart-point:hover {
+  opacity: 0.75;
+}
+
+.chart-point {
+  fill: #d45d41;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.chart-line {
+  fill: none;
+  stroke: #4f7cc9;
+  stroke-width: 3;
+}
+
+.chart-tooltip {
+  position: absolute;
+  display: none;
+  max-width: 260px;
+  padding: 8px 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  font-size: 13px;
+  line-height: 1.35;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.chart-empty-message {
+  font-size: 18px;
+  fill: #555;
+}

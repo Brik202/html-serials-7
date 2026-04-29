@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Таблица и формы</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1 align="center">Таблица и формы</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html" title="Главная">Главная</a></li>
+      <li><a href="data.html" title="Данные и формы">Таблица и формы</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <fieldset>
+    <legend>Фильтрация таблицы</legend>
+    <label>Название:
+      <input id="filter-name" type="search">
+    </label>
+    <br>
+    <label>Жанр:
+      <input id="filter-genre" type="search">
+    </label>
+    <br>
+    <label>Страна:
+      <input id="filter-country" type="search">
+    </label>
+    <br>
+    <label>Статус:
+      <input id="filter-status" type="search">
+    </label>
+    <br>
+    <label>Сезонов от:
+      <input id="filter-seasons-min" type="number" min="0" step="1">
+    </label>
+    <label>до:
+      <input id="filter-seasons-max" type="number" min="0" step="1">
+    </label>
+    <br>
+    <label>Рейтинг от:
+      <input id="filter-rating-min" type="number" min="0" max="10" step="0.1">
+    </label>
+    <label>до:
+      <input id="filter-rating-max" type="number" min="0" max="10" step="0.1">
+    </label>
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Многоуровневая сортировка</legend>
+    <label>Первый уровень:
+      <select class="js-sort-field" id="sort-level-1"></select>
+      по убыванию?
+      <input id="sort-desc-1" type="checkbox">
+    </label>
+    <br>
+    <label>Второй уровень:
+      <select class="js-sort-field" id="sort-level-2"></select>
+      по убыванию?
+      <input id="sort-desc-2" type="checkbox">
+    </label>
+    <br>
+    <label>Третий уровень:
+      <select class="js-sort-field" id="sort-level-3"></select>
+      по убыванию?
+      <input id="sort-desc-3" type="checkbox">
+    </label>
+    <br>
+    <label>Четвертый уровень:
+      <select class="js-sort-field" id="sort-level-4"></select>
+      по убыванию?
+      <input id="sort-desc-4" type="checkbox">
+    </label>
+    <br>
+    <input id="sort-button" type="button" value="Сортировать">
+  </fieldset>
+
+
+  <section id="visualization" class="visualization-section">
+    <h2>Визуализация табличных данных</h2>
+
+    <fieldset class="visualization-controls">
+      <legend>Параметры диаграммы</legend>
+      <label>Координата X:
+        <select id="chart-x-field"></select>
+      </label>
+      <br>
+      <label>Координата Y:
+        <select id="chart-y-field"></select>
+      </label>
+      <br>
+      <label>Способ визуализации:
+        <select id="chart-type">
+          <option value="bar">Столбчатая диаграмма</option>
+          <option value="scatter">Точечная диаграмма</option>
+          <option value="line">График</option>
+        </select>
+      </label>
+      <br>
+      <input id="chart-build-button" type="button" value="Построить">
+    </fieldset>
+
+    <div id="chart-wrapper" class="chart-wrapper">
+      <svg id="serials-chart" aria-label="Визуализация таблицы сериалов"></svg>
+      <div id="chart-tooltip" class="chart-tooltip"></div>
+    </div>
+  </section>
+
+  <h2>Таблица сериалов</h2>
+
+  <table id="serials-table" border="1" cellpadding="6" cellspacing="0">
+    <thead>
+      <tr>
+        <th>№</th>
+        <th>Название</th>
+        <th>Жанр</th>
+        <th>Страна</th>
+        <th>Сезонов</th>
+        <th>Рейтинг</th>
+        <th>Статус</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <p><a href="index.html" title="Назад на главную">← Вернуться на главную</a></p>
+</main>
+
+<footer>
+  <p>Группа: Б9123-02.03.03тп · Разработчик: Боровой Димитрий</p>
+</footer>
+
+</body>
+</html>
